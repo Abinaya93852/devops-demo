@@ -10,12 +10,12 @@ class GreetingServiceTest {
 
       @Test
       void greetsByName() {
-          assertEquals("Hello, Ram! BROKEN from the DevOps pipeline.", service.greet("Ram"));
+          assertEquals("Hello, Ram! Greetings from the DevOps pipeline.", service.greet("Ram"));
       }
 
       @Test
       void trimsTheName() {
-          assertEquals("Hello, Ram! BROKEN from the DevOps pipeline.", service.greet("          Ram   "));
+          assertEquals("Hello, Ram! Greetings from the DevOps pipeline.", service.greet("          Ram   "));
       }
 
       @Test
