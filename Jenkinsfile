@@ -139,7 +139,7 @@ pipeline {
         stage('Smoke Test') {
             steps {
                 sh '''
-                    NODE_IP=$(kubectl get nodes -o jsonpath='{.items[0].status.addresses[0].value}')
+                    NODE_IP=$(kubectl get nodes -o jsonpath='{.items[0].status.addresses[0].address}')
                     echo "Testing http://$NODE_IP:30080"
                     for i in $(seq 1 20); do
                         if curl -sf "http://$NODE_IP:30080/actuator/health" | grep -q UP; then
