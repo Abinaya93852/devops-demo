@@ -16,7 +16,7 @@ public class GreetingController {
 
       @GetMapping("/")
       public String home() {
-          return "devops-demo is running. Try /api/greet?name=Ram";
+          return "devops-demo is running (v2). Try /api/greet?name=Ram";
       }
 
       @GetMapping("/api/greet")
