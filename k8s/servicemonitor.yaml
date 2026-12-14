@@ -1,0 +1,19 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: devops-demo
+  namespace: devops-demo
+  labels:
+    app: devops-demo
+    release: monitoring
+spec:
+  selector:
+    matchLabels:
+      app: devops-demo
+  namespaceSelector:
+    matchNames:
+      - devops-demo
+  endpoints:
+    - port: http
+      path: /actuator/prometheus
+      interval: 15s
