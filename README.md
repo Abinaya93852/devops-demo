@@ -2,6 +2,9 @@
 
 ## Project Overview
 This project demonstrates an end-to-end DevOps CI/CD pipeline to automate application build, code quality analysis, artifact publishing, Docker image creation, Kubernetes deployment, and application monitoring.
+## Project Architecture
+
+![DevOps CI/CD Pipeline Architecture](<End-to-End DevOps CI_CD Pipeline Architecture.png>)
 
 ## Technologies Used
 - **Cloud Platform:** AWS EC2
